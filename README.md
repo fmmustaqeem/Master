@@ -14,14 +14,23 @@
 
 ## GitHub account scope
 
-The current audit scope covers **four GitHub accounts and 33 repositories**:
+The verified inventory checked on **2026-12-05** contains **34 repositories**: 33 repositories across four primary GitHub account identities, plus one collaborator-accessible repository. The user confirmed that `fmaigames` and `letustwatches` refer to one account, not two. The connected GitHub API currently reports the repository owner as `fmaigames`.
 
 1. [fmmustaqeem](https://github.com/fmmustaqeem)
 2. [wakilmustaqeem](https://github.com/wakilmustaqeem)
 3. [hidayattubeofficial-ai](https://github.com/hidayattubeofficial-ai)
 4. [fmaigames](https://github.com/fmaigames)
 
-The repository inventory is being collected account by account. Repository ownership, visibility, purpose, default branch, README, releases, packages, issues, pull requests, and existing automation should be documented from available evidence. Counts and statuses must be updated only when verified.
+| Primary owner / access group | Repositories visible | Repository names |
+|---|---:|---|
+| `fmmustaqeem` | 15 | `fm-commerce-platform`, `fm-gifts-luxury-watches`, `fm-home`, `fm-poc-p0`, `Fm-computer`, `FM-Market`, `Fm-B2B-Market`, `FM-Chess`, `Amazon-Affiliate-Business`, `DroidRunner`, `open-duet`, `Wakil-Standalone-APK-`, `fm-tools`, `Runner_Manager`, `Master` |
+| `wakilmustaqeem` | 10 | `Toyup`, `fm-domain-hosting-hunter`, `biztoollkit`, `biztoolkit`, `invoiceflow`, `ai-faceless-youtube`, `fm-tools`, `private-Shared-Research-Library`, `science-magazine`, `Wakil-Standalone-APK-` |
+| `fmaigames` (same account as user-referenced `letustwatches`) | 5 | `Fmaigames`, `free-games-app`, `fm-messenger`, `fmai-survival`, `FM-Theme-Park` |
+| `hidayattubeofficial-ai` | 3 | `-`, `Hidayat-Computer`, `Technology` |
+| Collaborator-accessible owner `mujtabawakil` | 1 | `youtube-shorts-automation` |
+| **Total** | **34** | **34 repository records** |
+
+All 34 repository metadata records and default-branch README files were retrieved in this pass. This is a baseline inventory, not a claim that every file, release, package, workflow, secret, or deployment in all repositories has been exhaustively audited. The collaborator repository remains separately owned by `mujtabawakil`; access does not change ownership. The repository names `fm-tools` and `Wakil-Standalone-APK-` appear under two different owners and are separate repositories.
 
 ## Project boundaries
 
@@ -79,9 +88,9 @@ A shared FM ecosystem does not mean these products should be merged into one ind
 
 - [x] Master repository created.
 - [x] Initial repository details recorded: public repository, main branch, one initial commit, and README as the only file shown in the supplied repository snapshot.
-- [ ] Complete read-only inventory of all 33 repositories across the four accounts.
-- [ ] Record repository-level findings and outstanding risks.
-- [ ] Produce the consolidated audit report.
+- [x] Inventory all 34 currently accessible repository records and retrieve their default-branch README files (2026-12-05).
+- [x] Record initial repository purpose/boundary and README-level status; deep file/workflow/release audits remain project-specific.
+- [ ] Produce the consolidated deep audit report, including workflow/release evidence for each repository.
 - [ ] Propose a future architecture and integration plan for review.
 - [ ] Obtain explicit approval before any implementation or repository mutation.
 
