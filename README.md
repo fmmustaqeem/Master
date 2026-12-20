@@ -14,12 +14,13 @@
 
 ## GitHub account scope
 
-The current audit scope covers **four GitHub accounts and 33 repositories**:
+The latest connected GitHub inventory snapshot (20 December 2026) shows **four FM ecosystem identities plus one separate Mujtaba identity, across 35 repositories**:
 
 1. [fmmustaqeem](https://github.com/fmmustaqeem)
 2. [wakilmustaqeem](https://github.com/wakilmustaqeem)
 3. [hidayattubeofficial-ai](https://github.com/hidayattubeofficial-ai)
-4. [fmaigames](https://github.com/fmaigames)
+4. [fmaigames](https://github.com/fmaigames) — same account identity as `letustwatches` in the owner's account map.
+5. [mujtabawakil](https://github.com/mujtabawakil) — separate owner/project; keep its credentials and work separate.
 
 The repository inventory is being collected account by account. Repository ownership, visibility, purpose, default branch, README, releases, packages, issues, pull requests, and existing automation should be documented from available evidence. Counts and statuses must be updated only when verified.
 
@@ -100,3 +101,8 @@ After the inventory is complete, this repository can hold the approved FM Master
 ---
 
 *This README is a working record. Update it as repository facts are verified; do not present pending audit items as completed work.*
+
+
+## Verified AI provider inventory — 20 December 2026
+
+The current 35-repository AI/provider review is maintained in [FM Home — AI Ecosystem Inventory](https://github.com/fmmustaqeem/fm-home/blob/feat/four-account-ai-team-dispatcher-plan/docs/AI-ECOSYSTEM-INVENTORY-2026-12-20.md). It records the 16/10/5/3/1 repository split, distinguishes the four named cloud providers (OpenAI, DeepSeek, Gemini and OpenRouter) from Qwen models routed through OpenRouter, and documents local Ollama/Hidayat LLM and Piper/eSpeak projects. Provider code is not proof of a configured key or live connection. Mujtaba remains a separate owner.
